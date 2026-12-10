@@ -1,0 +1,29 @@
+# Python virtual environment
+.venv/
+venv/
+
+# Environment variables & secrets
+.env
+.env.*
+!.env.example
+
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Coverage & test artifacts
+htmlcov/
+.coverage
+.coverage.*
+
+# Logs & local editor files
+*.log
+.vscode/
+.idea/
+~$*
+New Text Document.txt
